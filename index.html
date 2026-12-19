@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Gestión de Inventario y Ventas</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: Arial, sans-serif; background-color: #dbeafe; color: #1e293b; }
+        header { background-color: #1e3a8a; color: #ffffff; padding: 20px; text-align: center; }
+        nav ul { list-style: none; display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-top: 12px; }
+        nav a { color: #ffffff; text-decoration: none; background-color: #2563eb; padding: 8px 15px; border-radius: 5px; font-weight: bold; }
+        main { max-width: 950px; margin: 20px auto; padding: 0 15px; }
+        section, aside { background-color: #ffffff; border-radius: 10px; padding: 22px; margin-bottom: 18px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        #inicio { background-color: #3b82f6; color: #ffffff; text-align: center; }
+        h2 { color: #1e3a8a; margin-bottom: 10px; border-bottom: 2px solid #93c5fd; padding-bottom: 5px; }
+        .tarjetas { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 15px; margin-top: 12px; }
+        .card { background-color: #eff6ff; border: 1px solid #bfdbfe; border-radius: 8px; padding: 15px; }
+        .btn { display: inline-block; background-color: #16a34a; color: #ffffff; padding: 10px 16px; border: none; border-radius: 5px; text-decoration: none; font-weight: bold; margin-top: 10px; cursor: pointer; }
+        aside { background-color: #fef3c7; border-left: 6px solid #f59e0b; }
+        input, textarea { width: 100%; padding: 9px; margin: 5px 0 10px 0; border: 1px solid #cbd5e1; border-radius: 5px; }
+        footer { background-color: #0f172a; color: #ffffff; text-align: center; padding: 15px; }
+        @media (max-width: 600px) { nav ul { flex-direction: column; } }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Sistema de Gestión de Inventario y Ventas</h1>
+        <p>Plataforma web integral para administrar productos, clientes y control de stock</p>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#quienes-somos">Quiénes Somos</a></li>
+                <li><a href="#servicios">Servicios o Productos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio">
+            <h1>Bienvenido a Nuestro Sistema Comercial</h1>
+            <p>Optimiza el control de inventario, entradas, salidas y reportes diarios de tu negocio.</p>
+            <a href="#servicios" class="btn">Ver Productos y Servicios</a>
+        </section>
+
+        <section id="quienes-somos">
+            <h2>Quiénes Somos</h2>
+            <article>
+                <p>Somos un proyecto tecnológico enfocado en transformar la administración comercial mediante herramientas digitales accesibles, intuitivas y eficientes. Nuestro sistema nació con el objetivo de ayudar a emprendedores, tiendas locales y distribuidoras a dejar atrás los registros manuales en papel u hojas de cálculo desordenadas. Creemos firmemente que el control exacto del inventario y el seguimiento detallado de las ventas son la base para el crecimiento sostenible de cualquier negocio moderno, permitiendo visualizar existencias al instante y evitar pérdidas.</p>
+            </article>
+        </section>
+
+        <section id="servicios">
+            <h2>Servicios o Productos</h2>
+            <div class="tarjetas">
+                <div class="card">
+                    <h3>Control de Stock</h3>
+                    <p>Supervisión en tiempo real con alertas automáticas de inventario mínimo.</p>
+                    <a href="#contacto" class="btn">Actualizar Inventario</a>
+                </div>
+                <div class="card">
+                    <h3>Ventas y Facturación</h3>
+                    <p>Registro rápido de ventas diarias, comprobantes e historial de clientes.</p>
+                    <a href="#contacto" class="btn">Registrar Venta</a>
+                </div>
+                <div class="card">
+                    <h3>Reportes Comerciales</h3>
+                    <p>Generación automática de balances diarios y mensuales de rentabilidad.</p>
+                    <a href="#contacto" class="btn">Ver Reportes</a>
+                </div>
+            </div>
+        </section>
+
+        <aside>
+            <h3>Información Complementaria y Promociones</h3>
+            <p><strong>Promoción del mes:</strong> Obtén 30 días de prueba gratuita y migración sin costo de tu catálogo inicial.</p>
+            <p><strong>Horario de atención:</strong> Lunes a viernes de 08:00 a 18:00 horas.</p>
+        </aside>
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <form>
+                <label for="nombre">Nombre completo:</label>
+                <input type="text" id="nombre" placeholder="Ingresa tu nombre" required>
+                <label for="correo">Correo electrónico:</label>
+                <input type="email" id="correo" placeholder="nombre@ejemplo.com" required>
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" rows="3" placeholder="Escribe tu consulta..." required></textarea>
+                <button type="submit" class="btn">Enviar Mensaje</button>
+            </form>
+            <p style="margin-top: 12px;"><strong>Correo:</strong> contacto@gestioninventario.ec | <strong>Teléfono:</strong> +593 99 123 4567</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Desarrollado por: Elvira Virginia Chica Angulo | Asignatura: Desarrollo de Aplicaciones Web | Año: 2026</p>
+    </footer>
+</body>
+</html>
